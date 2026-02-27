@@ -1,4 +1,5 @@
-## Hi there 👋
+## ThatNemusy.ts
+Hiya everyone, welcome to my GitHub Profile, I am Nemusy, a developer that focuses on programming in programming languages such as TypeScript and LuaU. I am not open for commissions.
 
 <!--
 **ThatNemusy/ThatNemusy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
